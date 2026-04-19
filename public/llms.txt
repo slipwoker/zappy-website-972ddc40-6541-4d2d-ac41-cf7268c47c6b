@@ -1,0 +1,59 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+פלטפורמת סוחרי הרכב המובילה בישראל! העלה תמונות של רגבים, הצג את המלאי שלך ומשוך קונים רציניים. הצטרף אלפי סוחרים שכבר מוכרים חכם יותר עם DriveHub.
+
+### תכונות
+https://example.com/features
+גלה את הכלים החכמים שמשנים את דרך המכירה של רגבים: העלאת תמונות מהירה, ניהול מלאי קל ותצוגה מקצועית שמביאה קונים. תכונות שתוכננו בדיוק עבור סוחרי רכב מנוסים.
+
+### אודות
+https://example.com/about
+DriveHub נולדה מתוך הבנה עמוקה של עולם סוחרי הרגבים. אנחנו מאמינים שכל סוחר רכב מגיע לפלטפורמה שעובדת בשבילו. גלה את החזון, הצוות והמשימה שמניעים אותנו קדימה.
+
+### צור קשר
+https://example.com/contact
+יש לך שאלות על הצגת הרגבים שלך בפלטפורמה? צוות DriveHub כאן בשבילך! פנה אלינו עכשיו וקבל מענה מהיר מסוחרי רכב שמבינים את הצרכים שלך. אל תחכה — התחל למכור חכם היום.
+
+### Products
+https://example.com/products
+המוצרים שלנו - DriveHub
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - DriveHub
+
+### Category
+https://example.com/category/:slug
+מוצרים - DriveHub
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
